@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo-P – Support</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f5f5f7;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --border: #e5e5ea;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --accent: #2997ff;
+        --border: #2c2c2e;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2.25rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .contact-card {
+      background-color: var(--surface);
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-card p {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tip {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .faq-item {
+      padding: 1.15rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-item h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .faq-item p,
+    .faq-item ul,
+    .faq-item ol {
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+
+    ul, ol {
+      padding-left: 1.25rem;
+      margin-top: 0.4rem;
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Photo-P Support</h1>
+      <p class="subtitle">Need help, have a question, or want to share feedback? We’re here to help.</p>
+    </header>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <div class="contact-card">
+        <p><strong>Email:</strong> <a href="mailto:shengdong4@gmail.com">shengdong4@gmail.com</a></p>
+        <p><strong>Response Time:</strong> We typically reply within 1–2 business days.</p>
+      </div>
+      <p class="tip">
+        When reaching out about an issue, please include your <strong>iPhone model</strong>, <strong>iOS version</strong>, and <strong>app version</strong> (found in the app’s Settings) so we can help you faster.
+      </p>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+      <article class="faq-item">
+        <h3>How do I add the camera capture widget or Control Center button?</h3>
+        <ul>
+          <li><strong>Home Screen / Lock Screen Widget:</strong> Touch and hold an empty area on your Home Screen or Lock Screen, tap <strong>Edit</strong> (or <strong>+</strong>), search for <strong>[App Name]</strong>, and choose your preferred widget size.</li>
+          <li><strong>Control Center:</strong> Swipe down from the top-right corner of your screen, tap <strong>+</strong> in the top-left corner, tap <strong>Add a Control</strong>, and select <strong>[App Name]</strong>.</li>
+        </ul>
+      </article>
+
+      <article class="faq-item">
+        <h3>Why isn’t the camera opening when I use the app or widget?</h3>
+        <p>Make sure camera permissions are enabled for <strong>Photo-P</strong>:</p>
+        <ol>
+          <li>Open the iOS <strong>Settings</strong> app.</li>
+          <li>Scroll down and tap <strong>Photo-P</strong>.</li>
+          <li>Toggle <strong>Camera</strong> (and <strong>Photos</strong>, if importing) <strong>On</strong>.</li>
+        </ol>
+      </article>
+
+      <article class="faq-item">
+        <h3>How does iCloud sync work?</h3>
+        <p>
+          When iCloud sync is enabled, your photos and categories are stored privately in your personal iCloud account and sync across devices signed into the same Apple ID. Make sure you are signed into iCloud in iOS <strong>Settings &gt; Sheng Dong &gt; iCloud</strong> and have an active internet connection.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Where are my photos stored?</h3>
+        <p>
+          Your photos are stored locally on your device and, if enabled, synced privately through your personal iCloud account. We do not have access to your photos.
+        </p>
+      </article>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Photo-P</span>
+      <a href="[privacy-policy-url]">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
